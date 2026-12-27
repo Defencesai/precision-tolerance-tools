@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defences-tolerance-tools"
+version = "0.1.0"
+description = "Tolerance stack-ups and honest pass/fail decisions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.urls]
+Homepage = "https://defences.ai"
+
+[tool.setuptools]
+packages = ["tolerance_tools"]
+
+[tool.setuptools.package-data]
+"tolerance_tools" = ["*.json"]
